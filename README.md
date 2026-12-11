@@ -1,17 +1,19 @@
 # Christian film library
 
-A standalone static catalogue of Christian short films. Open index.html in a browser. No build step, API key, account, analytics or video storage is required.
+A standalone static catalogue of Christian short films. Open index.html in a browser. No build step, API key, account or video storage is required. No videos are hosted here; every film plays from its original upload.
 
-## Current selection
-Four Moving Works films with original YouTube links matched to the filmmaker’s own pages. Runtime and language appear only where verified. Editorial summaries and themes are labelled. catalogue.json records source URLs and verification dates.
+## What is in here
 
-## Deployment
-Live site: https://suhek7.github.io/christian-film-library/
+- `index.html`: the catalogue. All 79 films sit in one data array inside the page, with search, filters, categories and the in-site player.
+- `films/`: one page per film, with its description, content note and watch links.
+- `assets/`: the thumbnail for each film.
+- `privacy.html`: the privacy and cookies notice.
+- `catalogue.json`, `films.js`, `films-extra.js`, `films-extra-2.js`: the earlier four-film data files, kept for history. `index.html` no longer reads them.
 
-Free GitHub Pages serves the root of main. The repository and website are public with owner approval. This repo is separate from the career site. All four original YouTube players were checked playing in-page on 30 October 2026; availability can change.
+## Where it runs
 
-## Curation
-Weekly curation prioritizes English, then Tamil, then other languages. Add films only after checking the original filmmaker upload, credits, description and availability. Do not infer a film’s language from a translation download. Record missing metadata as unknown. Keep copyrighted films on their original host. Filmmaker submissions require approval; no live submission backend exists.
+Live on Cloudflare Pages at https://film-library-playback-test.pages.dev/ and published from this repo by GitHub Pages at https://suhek7.github.io/christian-film-library/. The repository and website are public with owner approval. This repo is separate from the career site.
 
-## Rights
-Films and thumbnails belong to their respective creators. Inclusion does not imply endorsement or a redistribution licence. No film files are stored here.
+## Status
+
+The 79-film catalogue, the per-film pages and the thumbnails were recovered from the live Cloudflare deployment on 11 December 2026 and committed here, so this repo now matches what is actually serving. Film availability changes over time.
